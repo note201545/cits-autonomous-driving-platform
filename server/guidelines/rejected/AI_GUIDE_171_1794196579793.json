@@ -1,0 +1,72 @@
+{
+  "candidate_id": "AI_GUIDE_171_1794196579793",
+  "status": "REJECTED",
+  "generated_by": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "generated_at": 1794196579.7937574,
+  "source": {
+    "lane": {
+      "segment_id": 171,
+      "road_id": 40,
+      "lane_id": -4,
+      "start_lon": 126.979457,
+      "start_lat": 37.564334,
+      "end_lon": 126.98479,
+      "end_lat": 37.564333,
+      "change_left": true,
+      "change_right": true
+    },
+    "statistics": {
+      "segment_id": 171,
+      "total_reports": 2,
+      "active_reports": 2,
+      "recent_24h": 2,
+      "types": {
+        "ACCIDENT": 1,
+        "CONGESTION": 0,
+        "CONSTRUCTION": 0,
+        "LANE_BLOCKED": 0,
+        "LANE_CHANGE_DIFFICULTY": 0,
+        "OBSTACLE": 1,
+        "OTHER": 0,
+        "ROAD_CLOSED": 0
+      },
+      "recent_reports": [
+        {
+          "report_type": "ACCIDENT",
+          "description": "사고발생",
+          "created_at": 1794196565.0637004,
+          "source": "MOBILE_USER"
+        },
+        {
+          "report_type": "OBSTACLE",
+          "description": "1055",
+          "created_at": 1794188139.2367127,
+          "source": "MOBILE_USER"
+        }
+      ]
+    }
+  },
+  "guideline": {
+    "guideline_id": "AI_GUIDE_171_1794196579793",
+    "segment_id": 171,
+    "road_id": 40,
+    "lane_id": -4,
+    "risk_level": "MEDIUM",
+    "reason": "해당 구간 내 사고 및 장애물 제보가 2건 접수되어 안전을 위해 속도 제한 및 차선 변경을 권고합니다.",
+    "confidence": 0.65,
+    "directives": [
+      {
+        "action": "TARGET_SPEED",
+        "value": 30,
+        "trigger_distance_m": 50
+      },
+      {
+        "action": "CHANGE_LANE_LEFT",
+        "value": null,
+        "trigger_distance_m": 100
+      }
+    ]
+  },
+  "rejected_at": 1794196600.647018
+}

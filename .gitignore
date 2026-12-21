@@ -1,0 +1,22 @@
+# 비밀값
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Node / Expo / Vite
+node_modules/
+dist/
+.expo/
+web-build/
+
+# 런타임 데이터
+server/guidelines/history/
+*.log
+
+# 대용량 (CARLA 녹화·모델 가중치)
+*.pth
+*.pt
+*.ckpt

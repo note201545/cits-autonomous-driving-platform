@@ -1,0 +1,162 @@
+{
+    "_checkpoint": {
+        "global_record": {
+            "index": -1,
+            "route_id": -1,
+            "status": "Failed",
+            "infractions": {
+                "collisions_layout": 0.428,
+                "collisions_pedestrian": 0.0,
+                "collisions_vehicle": 0.856,
+                "red_light": 0.0,
+                "stop_infraction": 0.0,
+                "outside_route_lanes": 0.0,
+                "min_speed_infractions": 0.0,
+                "yield_emergency_vehicle_infractions": 0.0,
+                "scenario_timeouts": 0.0,
+                "route_dev": 0.0,
+                "vehicle_blocked": 0.0,
+                "route_timeout": 0.0
+            },
+            "scores_mean": {
+                "score_composed": 6.020266,
+                "score_route": 33.97,
+                "score_penalty": 0.25605
+            },
+            "scores_std_dev": {
+                "score_composed": 4.334,
+                "score_route": 36.43,
+                "score_penalty": 0.147
+            },
+            "meta": {
+                "total_length": 14774.516,
+                "duration_game": 1015.05,
+                "duration_system": 7098.585,
+                "exceptions": [
+                    [
+                        "RouteScenario_0_rep0",
+                        0,
+                        "Failed"
+                    ],
+                    [
+                        "RouteScenario_1_rep0",
+                        1,
+                        "Failed"
+                    ]
+                ]
+            }
+        },
+        "progress": [
+            2,
+            2
+        ],
+        "records": [
+            {
+                "index": 0,
+                "route_id": "RouteScenario_0_rep0",
+                "status": "Failed",
+                "num_infractions": 2,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=19113 at (x=522.139, y=5582.978, z=368.887)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=19113 at (x=522.139, y=5582.978, z=368.887)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 8.21,
+                    "score_penalty": 0.36,
+                    "score_composed": 2.9556
+                },
+                "meta": {
+                    "route_length": 8061.292,
+                    "duration_game": 214.55,
+                    "duration_system": 1609.702
+                }
+            },
+            {
+                "index": 1,
+                "route_id": "RouteScenario_1_rep0",
+                "status": "Failed",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.vegetation and id=0 at (x=-831.033, y=3728.687, z=365.266)",
+                        "Agent collided against object with type=static.vegetation and id=0 at (x=-830.78, y=3733.682, z=365.228)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=23176 at (x=-1320.677, y=3259.765, z=347.572)",
+                        "Agent collided against object with type=vehicle.diamondback.century and id=22833 at (x=-1130.474, y=3691.472, z=354.494)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 59.73,
+                    "score_penalty": 0.1521,
+                    "score_composed": 9.084933
+                },
+                "meta": {
+                    "route_length": 6713.224,
+                    "duration_game": 800.5,
+                    "duration_system": 5488.883
+                }
+            }
+        ]
+    },
+    "entry_status": "Finished",
+    "eligible": true,
+    "sensors": [],
+    "values": [
+        "6.020266",
+        "33.97",
+        "0.25605",
+        "0.0",
+        "0.856",
+        "0.428",
+        "0.0",
+        "0.0",
+        "0.0",
+        "0.0",
+        "0.0",
+        "0.0",
+        "0.0",
+        "0.0",
+        "0.0"
+    ],
+    "labels": [
+        "Avg. driving score",
+        "Avg. route completion",
+        "Avg. infraction penalty",
+        "Collisions with pedestrians",
+        "Collisions with vehicles",
+        "Collisions with layout",
+        "Red lights infractions",
+        "Stop sign infractions",
+        "Off-road infractions",
+        "Route deviations",
+        "Route timeouts",
+        "Agent blocked",
+        "Yield emergency vehicles infractions",
+        "Scenario timeouts",
+        "Min speed infractions"
+    ]
+}

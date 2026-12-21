@@ -1,0 +1,860 @@
+{
+    "_checkpoint": {
+        "global_record": {
+            "index": -1,
+            "route_id": -1,
+            "status": "Failed",
+            "infractions": {
+                "collisions_layout": 0.374,
+                "collisions_pedestrian": 0.042,
+                "collisions_vehicle": 1.453,
+                "red_light": 0.374,
+                "stop_infraction": 0.042,
+                "outside_route_lanes": 0.299,
+                "min_speed_infractions": 0.125,
+                "yield_emergency_vehicle_infractions": 0.0,
+                "scenario_timeouts": 0.0,
+                "route_dev": 0.623,
+                "vehicle_blocked": 0.083,
+                "route_timeout": 0.0
+            },
+            "scores_mean": {
+                "score_composed": 15.738098,
+                "score_route": 56.506111,
+                "score_penalty": 0.354321
+            },
+            "scores_std_dev": {
+                "score_composed": 15.651,
+                "score_route": 29.679,
+                "score_penalty": 0.295
+            },
+            "meta": {
+                "total_length": 39629.52599999999,
+                "duration_game": 4580.55,
+                "duration_system": 20835.186999999998,
+                "exceptions": [
+                    [
+                        "RouteScenario_30_rep0",
+                        0,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_30_rep1",
+                        1,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_30_rep2",
+                        2,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_31_rep1",
+                        4,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_31_rep2",
+                        5,
+                        "Failed - Agent got blocked"
+                    ],
+                    [
+                        "RouteScenario_32_rep0",
+                        6,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_32_rep1",
+                        7,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_32_rep2",
+                        8,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_33_rep0",
+                        9,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_33_rep1",
+                        10,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_33_rep2",
+                        11,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_34_rep0",
+                        12,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_34_rep1",
+                        13,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_34_rep2",
+                        14,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_35_rep0",
+                        15,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_35_rep1",
+                        16,
+                        "Failed - Agent got blocked"
+                    ],
+                    [
+                        "RouteScenario_35_rep2",
+                        17,
+                        "Failed - Agent deviated from the route"
+                    ]
+                ]
+            }
+        },
+        "progress": [
+            18,
+            18
+        ],
+        "records": [
+            {
+                "index": 0,
+                "route_id": "RouteScenario_30_rep0",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 2,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 3.122 meters (0.23% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-4.954, y=-81.233, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 52.81,
+                    "score_penalty": 0.99775,
+                    "score_composed": 52.691167
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 156.4,
+                    "duration_system": 720.764
+                }
+            },
+            {
+                "index": 1,
+                "route_id": "RouteScenario_30_rep1",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 1,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-8.445, y=-79.26, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 52.69,
+                    "score_penalty": 1.0,
+                    "score_composed": 52.69
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 156.65,
+                    "duration_system": 699.738
+                }
+            },
+            {
+                "index": 2,
+                "route_id": "RouteScenario_30_rep2",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=958 at (x=636.628, y=144.57, z=-0.007)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=903 at (x=604.301, y=-13.802, z=-0.004)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 4.073 meters (0.29% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-4.945, y=-81.336, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 52.85,
+                    "score_penalty": 0.358944,
+                    "score_composed": 18.97018
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 155.9,
+                    "duration_system": 718.753
+                }
+            },
+            {
+                "index": 3,
+                "route_id": "RouteScenario_31_rep0",
+                "status": "Completed",
+                "num_infractions": 12,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.guardrail and id=0 at (x=117.127, y=234.181, z=-0.004)",
+                        "Agent collided against object with type=traffic.speed_limit.40 and id=1148 at (x=486.816, y=133.373, z=-0.006)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=1310 at (x=-17.947, y=51.333, z=-0.006)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2017 and id=1427 at (x=-266.411, y=135.07, z=-0.005)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2017 and id=1452 at (x=-9.142, y=99.459, z=-0.002)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2017 and id=1454 at (x=-6.407, y=152.817, z=-0.006)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 1224 at (x=-143.31, y=56.01, z=0.15)"
+                    ],
+                    "stop_infraction": [
+                        "Agent ran a stop with id=1144 at (x=527.13, y=60.52, z=0.0)"
+                    ],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 13.526 meters (0.7% of the completed route)"
+                    ],
+                    "min_speed_infractions": [
+                        "Average speed is 77.89% of the surrounding traffic's one",
+                        "Average speed is 70.05% of the surrounding traffic's one",
+                        "Average speed is 70.05% of the surrounding traffic's one"
+                    ],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.02355,
+                    "score_composed": 2.355036
+                },
+                "meta": {
+                    "route_length": 1947.013,
+                    "duration_game": 429.45,
+                    "duration_system": 2120.317
+                }
+            },
+            {
+                "index": 4,
+                "route_id": "RouteScenario_31_rep1",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.unknown and id=0 at (x=-259.025, y=129.782, z=0.151)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "red_light": [
+                        "Agent ran a red light 1901 at (x=-143.31, y=56.01, z=0.15)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 16.0 meters (2.33% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-269.13, y=112.0, z=6.282)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 35.32,
+                    "score_penalty": 0.444415,
+                    "score_composed": 15.696747
+                },
+                "meta": {
+                    "route_length": 1947.013,
+                    "duration_game": 134.4,
+                    "duration_system": 732.778
+                }
+            },
+            {
+                "index": 5,
+                "route_id": "RouteScenario_31_rep2",
+                "status": "Failed - Agent got blocked",
+                "num_infractions": 7,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.guardrail and id=0 at (x=117.409, y=235.554, z=-0.005)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=2376 at (x=-259.239, y=143.664, z=-0.006)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=2292 at (x=-10.893, y=90.474, z=-0.005)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=2435 at (x=-6.243, y=153.568, z=-0.006)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 2206 at (x=-143.31, y=56.01, z=0.15)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 79.833 meters (5.67% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=117.261, y=234.816, z=-0.005)"
+                    ],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 72.37,
+                    "score_penalty": 0.092712,
+                    "score_composed": 6.709551
+                },
+                "meta": {
+                    "route_length": 1947.013,
+                    "duration_game": 600.1,
+                    "duration_system": 3036.406
+                }
+            },
+            {
+                "index": 6,
+                "route_id": "RouteScenario_32_rep0",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 8,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.road and id=0 at (x=4.238, y=-35.293, z=0.984)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2017 and id=3243 at (x=156.574, y=-18.474, z=-0.007)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=3521 at (x=14.889, y=-21.656, z=-0.006)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=3545 at (x=-2.475, y=-38.674, z=0.104)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 3083 at (x=677.42, y=55.0, z=0.15)",
+                        "Agent ran a red light 3136 at (x=-143.31, y=56.01, z=0.15)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 61.569 meters (2.48% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-8.124, y=-95.166, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 83.22,
+                    "score_penalty": 0.067091,
+                    "score_composed": 5.583306
+                },
+                "meta": {
+                    "route_length": 2985.044,
+                    "duration_game": 658.55,
+                    "duration_system": 2539.697
+                }
+            },
+            {
+                "index": 7,
+                "route_id": "RouteScenario_32_rep1",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 7,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=3848 at (x=157.441, y=-18.906, z=-0.007)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=3878 at (x=29.694, y=-21.959, z=-0.006)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=3881 at (x=17.325, y=-15.102, z=-0.007)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 3691 at (x=677.42, y=55.0, z=0.15)",
+                        "Agent ran a red light 3744 at (x=-143.31, y=56.01, z=0.15)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 2.0 meters (0.08% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-8.493, y=-101.939, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 83.42,
+                    "score_penalty": 0.105755,
+                    "score_composed": 8.822081
+                },
+                "meta": {
+                    "route_length": 2985.044,
+                    "duration_game": 297.25,
+                    "duration_system": 1304.425
+                }
+            },
+            {
+                "index": 8,
+                "route_id": "RouteScenario_32_rep2",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 9,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0034 and id=4383 at (x=32.508, y=52.259, z=-0.006)"
+                    ],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.audi.tt and id=4478 at (x=11.811, y=48.92, z=-0.006)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=4478 at (x=291.951, y=49.424, z=-0.002)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=4590 at (x=74.084, y=-18.694, z=-0.006)",
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=4726 at (x=9.954, y=-112.751, z=-0.003)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 4231 at (x=677.42, y=55.0, z=0.15)",
+                        "Agent ran a red light 4284 at (x=-143.31, y=56.01, z=0.15)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 1.0 meters (0.04% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-8.544, y=-100.418, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 83.38,
+                    "score_penalty": 0.031739,
+                    "score_composed": 2.646418
+                },
+                "meta": {
+                    "route_length": 2985.044,
+                    "duration_game": 301.8,
+                    "duration_system": 1296.408
+                }
+            },
+            {
+                "index": 9,
+                "route_id": "RouteScenario_33_rep0",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 3,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=5160 at (x=56.36, y=-18.47, z=-0.006)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=5164 at (x=24.371, y=-21.834, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-5.173, y=-85.765, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 79.7,
+                    "score_penalty": 0.36,
+                    "score_composed": 28.692
+                },
+                "meta": {
+                    "route_length": 2325.786,
+                    "duration_game": 253.4,
+                    "duration_system": 1294.371
+                }
+            },
+            {
+                "index": 10,
+                "route_id": "RouteScenario_33_rep1",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=5444 at (x=326.548, y=244.774, z=-0.005)",
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=5457 at (x=524.976, y=247.069, z=-0.004)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=5626 at (x=9.351, y=-103.917, z=-0.004)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=5630 at (x=4.933, y=-110.841, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-11.877, y=-91.639, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 79.73,
+                    "score_penalty": 0.1296,
+                    "score_composed": 10.333008
+                },
+                "meta": {
+                    "route_length": 2325.786,
+                    "duration_game": 205.6,
+                    "duration_system": 1008.038
+                }
+            },
+            {
+                "index": 11,
+                "route_id": "RouteScenario_33_rep2",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 3,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.audi.tt and id=6053 at (x=9.284, y=-104.277, z=-0.005)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=6053 at (x=7.32, y=-108.934, z=-0.005)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-11.87, y=-92.188, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 79.73,
+                    "score_penalty": 0.36,
+                    "score_composed": 28.7028
+                },
+                "meta": {
+                    "route_length": 2325.786,
+                    "duration_game": 658.95,
+                    "duration_system": 2962.036
+                }
+            },
+            {
+                "index": 12,
+                "route_id": "RouteScenario_34_rep0",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 2,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=6359 at (x=9.416, y=-103.549, z=-0.004)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-11.906, y=-91.167, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 8.31,
+                    "score_penalty": 0.6,
+                    "score_composed": 4.986
+                },
+                "meta": {
+                    "route_length": 1515.306,
+                    "duration_game": 27.65,
+                    "duration_system": 108.111
+                }
+            },
+            {
+                "index": 13,
+                "route_id": "RouteScenario_34_rep1",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 3,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=6530 at (x=9.434, y=-103.318, z=-0.002)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=6533 at (x=4.059, y=-110.094, z=-0.007)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-5.25, y=-84.765, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 8.26,
+                    "score_penalty": 0.36,
+                    "score_composed": 2.9736
+                },
+                "meta": {
+                    "route_length": 1515.306,
+                    "duration_game": 23.15,
+                    "duration_system": 90.09
+                }
+            },
+            {
+                "index": 14,
+                "route_id": "RouteScenario_34_rep2",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=6699 at (x=9.418, y=-102.961, z=-0.001)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=6701 at (x=5.328, y=-108.415, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 0.756 meters (0.6% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-11.893, y=-90.198, z=-0.006)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 8.31,
+                    "score_penalty": 0.357837,
+                    "score_composed": 2.973626
+                },
+                "meta": {
+                    "route_length": 1515.306,
+                    "duration_game": 23.8,
+                    "duration_system": 92.092
+                }
+            },
+            {
+                "index": 15,
+                "route_id": "RouteScenario_35_rep0",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 3,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.unknown and id=0 at (x=-252.034, y=128.984, z=0.158)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 12.0 meters (3.9% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-260.227, y=108.432, z=7.28)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 17.02,
+                    "score_penalty": 0.624679,
+                    "score_composed": 10.632038
+                },
+                "meta": {
+                    "route_length": 1809.827,
+                    "duration_game": 41.6,
+                    "duration_system": 174.176
+                }
+            },
+            {
+                "index": 16,
+                "route_id": "RouteScenario_35_rep1",
+                "status": "Failed - Agent got blocked",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.guardrail and id=0 at (x=-328.446, y=107.791, z=0.149)",
+                        "Agent collided against object with type=static.pole and id=0 at (x=-328.4, y=98.317, z=0.145)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=7023 at (x=-288.943, y=62.091, z=0.108)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 85.348 meters (7.63% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-328.866, y=97.997, z=0.168)"
+                    ],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 61.77,
+                    "score_penalty": 0.234148,
+                    "score_composed": 14.463318
+                },
+                "meta": {
+                    "route_length": 1809.827,
+                    "duration_game": 321.2,
+                    "duration_system": 1333.368
+                }
+            },
+            {
+                "index": 17,
+                "route_id": "RouteScenario_35_rep2",
+                "status": "Failed - Agent deviated from the route",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.unknown and id=0 at (x=-259.204, y=130.179, z=0.15)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.mini.cooper_s_2021 and id=7629 at (x=-18.628, y=51.172, z=-0.007)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=7637 at (x=-9.188, y=98.842, z=-0.001)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 20.0 meters (1.9% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-269.476, y=104.929, z=7.605)"
+                    ],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 58.22,
+                    "score_penalty": 0.229558,
+                    "score_composed": 13.364893
+                },
+                "meta": {
+                    "route_length": 1809.827,
+                    "duration_game": 134.7,
+                    "duration_system": 603.619
+                }
+            }
+        ]
+    },
+    "entry_status": "Finished",
+    "eligible": true,
+    "sensors": [
+        "carla_camera",
+        "carla_imu",
+        "carla_gnss",
+        "carla_speedometer",
+        "carla_lidar"
+    ],
+    "values": [
+        "15.738098",
+        "56.506111",
+        "0.354321",
+        "0.042",
+        "1.453",
+        "0.374",
+        "0.374",
+        "0.042",
+        "0.299",
+        "0.623",
+        "0.0",
+        "0.083",
+        "0.0",
+        "0.0",
+        "0.125"
+    ],
+    "labels": [
+        "Avg. driving score",
+        "Avg. route completion",
+        "Avg. infraction penalty",
+        "Collisions with pedestrians",
+        "Collisions with vehicles",
+        "Collisions with layout",
+        "Red lights infractions",
+        "Stop sign infractions",
+        "Off-road infractions",
+        "Route deviations",
+        "Route timeouts",
+        "Agent blocked",
+        "Yield emergency vehicles infractions",
+        "Scenario timeouts",
+        "Min speed infractions"
+    ]
+}

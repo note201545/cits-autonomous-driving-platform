@@ -1,0 +1,65 @@
+{
+  "candidate_id": "AI_GUIDE_179_1795586490868",
+  "status": "CANDIDATE",
+  "generated_by": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "generated_at": 1795586490.8688295,
+  "source": {
+    "lane": {
+      "segment_id": 179,
+      "road_id": 39,
+      "lane_id": -3,
+      "start_lon": 126.978254,
+      "start_lat": 37.564366,
+      "end_lon": 126.978826,
+      "end_lat": 37.564366,
+      "change_left": false,
+      "change_right": true
+    },
+    "statistics": {
+      "segment_id": 179,
+      "total_reports": 1,
+      "active_reports": 1,
+      "recent_24h": 1,
+      "types": {
+        "ACCIDENT": 1,
+        "CONGESTION": 0,
+        "CONSTRUCTION": 0,
+        "LANE_BLOCKED": 0,
+        "LANE_CHANGE_DIFFICULTY": 0,
+        "OBSTACLE": 0,
+        "OTHER": 0,
+        "ROAD_CLOSED": 0
+      },
+      "recent_reports": [
+        {
+          "report_type": "ACCIDENT",
+          "description": "사고11",
+          "created_at": 1795586478.0338013,
+          "source": "MOBILE_USER"
+        }
+      ]
+    }
+  },
+  "guideline": {
+    "guideline_id": "AI_GUIDE_179_1795586490868",
+    "segment_id": 179,
+    "road_id": 39,
+    "lane_id": -3,
+    "risk_level": "MEDIUM",
+    "reason": "단일 제보로 해당 구간 내 사고 발생이 보고되었습니다. 안전을 위해 속도를 제한하고 우측 차선 변경을 권장합니다.",
+    "confidence": 0.6,
+    "directives": [
+      {
+        "action": "TARGET_SPEED",
+        "value": 30,
+        "trigger_distance_m": 50
+      },
+      {
+        "action": "CHANGE_LANE_RIGHT",
+        "value": null,
+        "trigger_distance_m": 100
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "zone_exit_ramp": {
+    "location": {"x": -8.44, "y": -81.50},
+    "radius_meters": 0.0,
+    "zone_type": "HIGHWAY_EXIT_RAMP",
+    "directive": {
+      "force_lane_change": "RIGHT",
+      "target_speed_kmh": 50
+    }
+  },
+  "zone_58": {
+    "location": {"x": 120.5, "y": -45.2},
+    "radius_meters": 0.0,
+    "zone_type": "RAILWAY_CROSSING",
+    "directive": {
+      "target_speed_kmh": 20
+    }
+  },
+  "zone_no_uturn": {
+    "location": {"x": -151.2, "y": -104.1},
+    "radius_meters": 38.0,
+    "zone_type": "LANE_KEEPING_ZONE",
+    "directive": {
+      "force_lane_keeping": true
+    }
+  }
+}

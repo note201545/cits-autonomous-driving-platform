@@ -1,0 +1,78 @@
+{
+  "candidate_id": "AI_GUIDE_172_1793022834049",
+  "status": "REJECTED",
+  "generated_by": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "generated_at": 1793022834.0495148,
+  "source": {
+    "lane": {
+      "segment_id": 172,
+      "road_id": 40,
+      "lane_id": -3,
+      "start_lon": 126.979457,
+      "start_lat": 37.564366,
+      "end_lon": 126.98479,
+      "end_lat": 37.564364,
+      "change_left": false,
+      "change_right": true
+    },
+    "statistics": {
+      "segment_id": 172,
+      "total_reports": 3,
+      "active_reports": 3,
+      "recent_24h": 1,
+      "types": {
+        "ACCIDENT": 1,
+        "CONGESTION": 2,
+        "CONSTRUCTION": 0,
+        "LANE_BLOCKED": 0,
+        "LANE_CHANGE_DIFFICULTY": 0,
+        "OBSTACLE": 0,
+        "OTHER": 0,
+        "ROAD_CLOSED": 0
+      },
+      "recent_reports": [
+        {
+          "report_type": "ACCIDENT",
+          "description": "사고발생 30",
+          "created_at": 1793022779.445854,
+          "source": "MOBILE_USER"
+        },
+        {
+          "report_type": "CONGESTION",
+          "description": "일시적 정체 발생",
+          "created_at": 1791735284.9606025,
+          "source": "MOBILE_USER"
+        },
+        {
+          "report_type": "CONGESTION",
+          "description": "테스트",
+          "created_at": 1791545831.4405909,
+          "source": "MOBILE_USER"
+        }
+      ]
+    }
+  },
+  "guideline": {
+    "guideline_id": "AI_GUIDE_172_1793022834049",
+    "segment_id": 172,
+    "road_id": 40,
+    "lane_id": -3,
+    "risk_level": "MEDIUM",
+    "reason": "총 3건의 제보 중 사고 1건 및 정체 2건이 확인되어 속도 제한 및 차선 변경을 권장합니다.",
+    "confidence": 0.75,
+    "directives": [
+      {
+        "action": "TARGET_SPEED",
+        "value": 40,
+        "trigger_distance_m": 50
+      },
+      {
+        "action": "CHANGE_LANE_RIGHT",
+        "value": null,
+        "trigger_distance_m": 100
+      }
+    ]
+  },
+  "rejected_at": 1793022854.860699
+}

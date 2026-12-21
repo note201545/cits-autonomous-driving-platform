@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  # 1. 공간 데이터베이스 (PostgreSQL + PostGIS 확장)
+  postgis:
+    image: postgis/postgis:15-3.4
+    container_name: cits_postgis
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-cits_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me}
+      POSTGRES_DB: ${POSTGRES_DB:-cits_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  # 2. 실시간 메시지 브로커 (Redis)
+  redis:
+    image: redis:alpine
+    container_name: cits_redis
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+
+volumes:
+  postgis_data: # DB 컨테이너가 꺼져도 데이터가 날아가지 않도록 볼륨 설정
+

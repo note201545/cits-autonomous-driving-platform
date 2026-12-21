@@ -1,0 +1,1005 @@
+{
+    "_checkpoint": {
+        "global_record": {},
+        "progress": [
+            26,
+            30
+        ],
+        "records": [
+            {
+                "index": 0,
+                "route_id": "RouteScenario_30_rep0",
+                "status": "Completed",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.audi.tt and id=295 at (x=600.724, y=-18.59, z=-0.007)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=383 at (x=8.469, y=-144.044, z=-0.003)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=353 at (x=-7.76, y=-119.318, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=353 at (x=-6.226, y=-74.182, z=-0.008)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 11.772 meters (0.45% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.129017,
+                    "score_composed": 12.901722
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 281.85,
+                    "duration_system": 1203.286
+                }
+            },
+            {
+                "index": 1,
+                "route_id": "RouteScenario_30_rep1",
+                "status": "Completed",
+                "num_infractions": 6,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.audi.tt and id=963 at (x=9.514, y=-141.262, z=-0.006)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=932 at (x=-6.892, y=-116.302, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=932 at (x=-5.942, y=-66.802, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=1060 at (x=-141.773, y=135.618, z=-0.003)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 639 at (x=-17.76, y=152.65, z=0.18)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 12.426 meters (0.47% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.090289,
+                    "score_composed": 9.028939
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 274.15,
+                    "duration_system": 1170.213
+                }
+            },
+            {
+                "index": 2,
+                "route_id": "RouteScenario_30_rep2",
+                "status": "Completed",
+                "num_infractions": 1,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 14.322 meters (0.55% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.994529,
+                    "score_composed": 99.452895
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 275.55,
+                    "duration_system": 1199.292
+                }
+            },
+            {
+                "index": 3,
+                "route_id": "RouteScenario_30_rep3",
+                "status": "Completed",
+                "num_infractions": 8,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=1932 at (x=620.105, y=141.908, z=-0.001)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=1930 at (x=604.939, y=-13.977, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=1909 at (x=9.826, y=-71.342, z=-0.004)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=2152 at (x=8.762, y=-143.851, z=-0.005)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=2154 at (x=-8.269, y=-117.656, z=-0.003)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=2254 at (x=-218.335, y=235.827, z=-0.005)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=2373 at (x=-312.984, y=112.245, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 7.623 meters (0.29% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.027912,
+                    "score_composed": 2.791205
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 275.8,
+                    "duration_system": 1196.28
+                }
+            },
+            {
+                "index": 4,
+                "route_id": "RouteScenario_30_rep4",
+                "status": "Completed",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=2570 at (x=540.26, y=142.515, z=-0.003)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=2570 at (x=656.093, y=134.974, z=-0.003)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=2736 at (x=8.898, y=-141.772, z=-0.007)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=2917 at (x=-314.089, y=109.631, z=-0.003)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 14.977 meters (0.57% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.128859,
+                    "score_composed": 12.885857
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 278.15,
+                    "duration_system": 1217.295
+                }
+            },
+            {
+                "index": 5,
+                "route_id": "RouteScenario_30_rep5",
+                "status": "Completed",
+                "num_infractions": 8,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=3142 at (x=660.404, y=126.544, z=-0.005)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=3142 at (x=658.834, y=76.538, z=-0.001)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=3143 at (x=598.891, y=-17.595, z=-0.007)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=3278 at (x=-8.09, y=-121.791, z=-0.004)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=3311 at (x=-7.309, y=-62.863, z=-0.005)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=3410 at (x=-166.376, y=139.762, z=-0.004)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 2987 at (x=-17.76, y=152.65, z=0.18)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 4.578 meters (0.17% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.032602,
+                    "score_composed": 3.260208
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 277.1,
+                    "duration_system": 1197.29
+                }
+            },
+            {
+                "index": 6,
+                "route_id": "RouteScenario_30_rep6",
+                "status": "Completed",
+                "num_infractions": 7,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=3658 at (x=462.362, y=-24.581, z=-0.005)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=3845 at (x=411.317, y=-23.429, z=-0.005)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=3903 at (x=2.905, y=-70.836, z=-0.003)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=3921 at (x=9.733, y=-140.502, z=-0.005)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=3904 at (x=-8.436, y=-59.66, z=-0.006)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=4038 at (x=-168.406, y=140.754, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 13.047 meters (0.5% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.046423,
+                    "score_composed": 4.642348
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 343.6,
+                    "duration_system": 1519.627
+                }
+            },
+            {
+                "index": 7,
+                "route_id": "RouteScenario_30_rep7",
+                "status": "Completed",
+                "num_infractions": 8,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=4289 at (x=604.128, y=-16.315, z=-0.006)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=4287 at (x=599.223, y=-18.727, z=0.004)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=4287 at (x=524.402, y=-19.745, z=0.002)",
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=4508 at (x=9.83, y=-140.674, z=-0.005)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=4474 at (x=-6.583, y=-77.084, z=-0.005)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=4610 at (x=-173.3, y=143.02, z=-0.006)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=4608 at (x=-213.501, y=236.524, z=-0.004)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 17.815 meters (0.68% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.027803,
+                    "score_composed": 2.78031
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 272.75,
+                    "duration_system": 1185.304
+                }
+            },
+            {
+                "index": 8,
+                "route_id": "RouteScenario_30_rep8",
+                "status": "Completed",
+                "num_infractions": 7,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=5094 at (x=8.88, y=-144.874, z=-0.001)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=5094 at (x=-6.81, y=-109.812, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=5189 at (x=-78.283, y=136.47, z=-0.002)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=5203 at (x=-221.866, y=235.147, z=-0.006)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=5282 at (x=-145.336, y=148.289, z=-0.006)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=5324 at (x=-315.986, y=120.628, z=-0.005)",
+                        "Agent collided against object with type=vehicle.mini.cooper_s_2021 and id=5322 at (x=-314.851, y=104.804, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.027994,
+                    "score_composed": 2.79936
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 284.15,
+                    "duration_system": 1237.33
+                }
+            },
+            {
+                "index": 9,
+                "route_id": "RouteScenario_30_rep9",
+                "status": "Completed",
+                "num_infractions": 7,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=5521 at (x=536.992, y=144.175, z=-0.004)",
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=5522 at (x=545.092, y=143.142, z=-0.007)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=5465 at (x=599.445, y=-20.395, z=-0.004)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=5692 at (x=9.641, y=-141.82, z=-0.004)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=5903 at (x=-315.107, y=122.631, z=-0.002)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=5908 at (x=-314.624, y=104.997, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 14.376 meters (0.55% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.0464,
+                    "score_composed": 4.63998
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 282.3,
+                    "duration_system": 1226.331
+                }
+            },
+            {
+                "index": 10,
+                "route_id": "RouteScenario_30_rep10",
+                "status": "Completed",
+                "num_infractions": 6,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0015 and id=6036 at (x=594.787, y=-20.496, z=-0.006)"
+                    ],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=6105 at (x=539.897, y=142.626, z=-0.003)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=6274 at (x=7.494, y=-146.145, z=-0.003)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=6247 at (x=-6.912, y=-90.417, z=-0.006)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=6383 at (x=-172.545, y=142.91, z=-0.002)",
+                        "Agent collided against object with type=vehicle.mini.cooper_s_2021 and id=6392 at (x=-204.417, y=146.987, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.03888,
+                    "score_composed": 3.888
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 281.55,
+                    "duration_system": 1222.281
+                }
+            },
+            {
+                "index": 11,
+                "route_id": "RouteScenario_30_rep11",
+                "status": "Completed",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=6701 at (x=639.39, y=144.037, z=0.001)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=6647 at (x=604.801, y=-13.917, z=-0.004)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=6782 at (x=531.095, y=-19.423, z=-0.006)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=7080 at (x=-313.886, y=110.656, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 3.27 meters (0.12% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.129438,
+                    "score_composed": 12.943811
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 277.45,
+                    "duration_system": 1226.348
+                }
+            },
+            {
+                "index": 12,
+                "route_id": "RouteScenario_30_rep12",
+                "status": "Completed",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=7250 at (x=378.492, y=147.012, z=-0.005)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=7225 at (x=623.904, y=145.305, z=-0.001)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=7446 at (x=9.477, y=-144.517, z=-0.002)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=7446 at (x=-6.858, y=-112.525, z=-0.004)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.1296,
+                    "score_composed": 12.96
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 277.55,
+                    "duration_system": 1218.3
+                }
+            },
+            {
+                "index": 13,
+                "route_id": "RouteScenario_30_rep13",
+                "status": "Completed",
+                "num_infractions": 9,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=7812 at (x=9.85, y=-70.711, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=8007 at (x=-10.667, y=-128.674, z=-0.005)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=8007 at (x=-7.716, y=-78.134, z=-0.007)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=8005 at (x=-7.436, y=-62.463, z=-0.006)",
+                        "Agent collided against object with type=vehicle.mini.cooper_s_2021 and id=8129 at (x=-165.964, y=139.539, z=-0.004)",
+                        "Agent collided against object with type=vehicle.dodge.charger_2020 and id=8150 at (x=-181.289, y=144.368, z=-0.007)",
+                        "Agent collided against object with type=vehicle.mini.cooper_s_2021 and id=8149 at (x=-216.969, y=235.941, z=-0.006)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 7756 at (x=676.91, y=153.85, z=0.0)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 22.231 meters (0.85% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.019429,
+                    "score_composed": 1.942905
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 282.5,
+                    "duration_system": 1245.315
+                }
+            },
+            {
+                "index": 14,
+                "route_id": "RouteScenario_30_rep14",
+                "status": "Completed",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=8380 at (x=9.901, y=-70.282, z=-0.005)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=8620 at (x=-5.314, y=-140.446, z=0.059)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=8728 at (x=-202.297, y=146.809, z=-0.002)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 7.848 meters (0.3% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.215352,
+                    "score_composed": 21.535243
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 288.85,
+                    "duration_system": 1269.375
+                }
+            },
+            {
+                "index": 15,
+                "route_id": "RouteScenario_30_rep15",
+                "status": "Completed",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0015 and id=8984 at (x=594.861, y=-22.416, z=-0.007)"
+                    ],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2017 and id=9163 at (x=408.053, y=-22.261, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=9314 at (x=-169.12, y=141.1, z=-0.004)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=9325 at (x=-212.035, y=236.606, z=-0.005)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 7.674 meters (0.29% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.107683,
+                    "score_composed": 10.768342
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 279.8,
+                    "duration_system": 1216.324
+                }
+            },
+            {
+                "index": 16,
+                "route_id": "RouteScenario_30_rep16",
+                "status": "Completed",
+                "num_infractions": 6,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=9615 at (x=379.46, y=146.559, z=-0.005)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=9784 at (x=2.974, y=-81.592, z=-0.003)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=9817 at (x=7.848, y=-144.599, z=-0.003)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=9784 at (x=-7.63, y=-115.269, z=-0.005)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=9784 at (x=-6.927, y=-71.704, z=-0.005)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=10029 at (x=-201.736, y=144.654, z=-0.002)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.046656,
+                    "score_composed": 4.6656
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 279.95,
+                    "duration_system": 1244.337
+                }
+            },
+            {
+                "index": 17,
+                "route_id": "RouteScenario_30_rep17",
+                "status": "Failed - Agent got blocked",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=10182 at (x=9.872, y=-71.106, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=10401 at (x=-11.456, y=-131.868, z=-0.003)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 13.626 meters (0.7% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-230.914, y=149.438, z=0.069)"
+                    ],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 73.71,
+                    "score_penalty": 0.357466,
+                    "score_composed": 26.348846
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 289.1,
+                    "duration_system": 1262.378
+                }
+            },
+            {
+                "index": 18,
+                "route_id": "RouteScenario_30_rep18",
+                "status": "Completed",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=10783 at (x=8.575, y=-67.622, z=-0.006)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=10783 at (x=11.488, y=-119.099, z=-0.008)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=10994 at (x=-9.865, y=-138.141, z=-0.003)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=11210 at (x=-152.209, y=143.691, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 14.269 meters (0.55% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.128893,
+                    "score_composed": 12.889335
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 280.65,
+                    "duration_system": 1250.357
+                }
+            },
+            {
+                "index": 19,
+                "route_id": "RouteScenario_30_rep19",
+                "status": "Completed",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=11602 at (x=9.665, y=-141.088, z=-0.005)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=11602 at (x=-9.717, y=-126.069, z=-0.016)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=11699 at (x=-172.983, y=142.761, z=-0.006)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=11699 at (x=-234.249, y=144.583, z=0.014)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 18.568 meters (0.71% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.128681,
+                    "score_composed": 12.868075
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 280.95,
+                    "duration_system": 1237.324
+                }
+            },
+            {
+                "index": 20,
+                "route_id": "RouteScenario_30_rep20",
+                "status": "Completed",
+                "num_infractions": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=12153 at (x=-10.083, y=-127.643, z=-0.006)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=12153 at (x=-8.002, y=-60.758, z=-0.006)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=12276 at (x=-76.195, y=136.905, z=-0.004)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=12289 at (x=-172.806, y=142.793, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 8.623 meters (0.33% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.129173,
+                    "score_composed": 12.917309
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 286.15,
+                    "duration_system": 1267.402
+                }
+            },
+            {
+                "index": 21,
+                "route_id": "RouteScenario_30_rep21",
+                "status": "Failed - Agent got blocked",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.audi.tt and id=12789 at (x=9.806, y=-140.406, z=-0.005)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=12888 at (x=-173.373, y=143.142, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 15.589 meters (0.81% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-228.226, y=150.984, z=0.069)"
+                    ],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 73.67,
+                    "score_penalty": 0.3571,
+                    "score_composed": 26.307563
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 288.4,
+                    "duration_system": 1278.413
+                }
+            },
+            {
+                "index": 22,
+                "route_id": "RouteScenario_30_rep22",
+                "status": "Failed - Agent got blocked",
+                "num_infractions": 9,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=13213 at (x=380.473, y=146.065, z=-0.006)",
+                        "Agent collided against object with type=vehicle.mercedes.coupe_2020 and id=13247 at (x=538.973, y=143.463, z=-0.006)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=13244 at (x=546.388, y=140.737, z=0.0)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=13427 at (x=8.61, y=-143.986, z=-0.003)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=13396 at (x=-8.123, y=-121.57, z=-0.004)",
+                        "Agent collided against object with type=vehicle.audi.tt and id=13427 at (x=-7.89, y=-62.25, z=-0.005)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 13085 at (x=-17.76, y=152.65, z=0.18)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 2.848 meters (0.15% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-231.126, y=148.876, z=0.069)"
+                    ],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 73.71,
+                    "score_penalty": 0.032611,
+                    "score_composed": 2.403769
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 509.65,
+                    "duration_system": 2289.68
+                }
+            },
+            {
+                "index": 23,
+                "route_id": "RouteScenario_30_rep23",
+                "status": "Completed",
+                "num_infractions": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=14102 at (x=9.906, y=-70.165, z=-0.005)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=14313 at (x=-10.285, y=-133.978, z=-0.006)",
+                        "Agent collided against object with type=vehicle.chevrolet.impala and id=14572 at (x=-314.317, y=108.818, z=-0.006)"
+                    ],
+                    "red_light": [],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 11.739 meters (0.45% of the completed route)"
+                    ],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.215031,
+                    "score_composed": 21.503144
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 279.45,
+                    "duration_system": 1227.286
+                }
+            },
+            {
+                "index": 24,
+                "route_id": "RouteScenario_30_rep24",
+                "status": "Completed",
+                "num_infractions": 3,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=14903 at (x=2.992, y=-79.604, z=-0.003)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=14903 at (x=-7.434, y=-113.817, z=-0.003)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 14612 at (x=-17.76, y=152.65, z=0.18)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 100,
+                    "score_penalty": 0.252,
+                    "score_composed": 25.2
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 283.05,
+                    "duration_system": 1262.336
+                }
+            },
+            {
+                "index": 25,
+                "route_id": "RouteScenario_30_rep25",
+                "status": "Failed - Agent got blocked",
+                "num_infractions": 6,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.mustang and id=15505 at (x=2.84, y=-73.396, z=-0.004)",
+                        "Agent collided against object with type=vehicle.ford.mustang and id=15505 at (x=-6.2, y=-58.76, z=-0.006)",
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=15621 at (x=-168.518, y=140.256, z=-0.011)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2017 and id=15631 at (x=-207.463, y=148.503, z=-0.004)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 15210 at (x=-17.76, y=152.65, z=0.18)"
+                    ],
+                    "stop_infraction": [],
+                    "outside_route_lanes": [],
+                    "min_speed_infractions": [],
+                    "yield_emergency_vehicle_infractions": [],
+                    "scenario_timeouts": [],
+                    "route_dev": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-207.386, y=148.693, z=-0.005)"
+                    ],
+                    "route_timeout": []
+                },
+                "scores": {
+                    "score_route": 72.91,
+                    "score_penalty": 0.09072,
+                    "score_composed": 6.614395
+                },
+                "meta": {
+                    "route_length": 2626.866,
+                    "duration_game": 297.6,
+                    "duration_system": 1342.453
+                }
+            }
+        ]
+    },
+    "entry_status": "Started",
+    "eligible": false,
+    "sensors": [
+        "carla_camera",
+        "carla_imu",
+        "carla_gnss",
+        "carla_speedometer",
+        "carla_lidar"
+    ],
+    "values": [],
+    "labels": []
+}

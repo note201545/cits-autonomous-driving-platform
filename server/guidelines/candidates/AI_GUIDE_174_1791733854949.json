@@ -1,0 +1,60 @@
+{
+  "candidate_id": "AI_GUIDE_174_1791733854949",
+  "status": "CANDIDATE",
+  "generated_by": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "generated_at": 1791733854.94902,
+  "source": {
+    "lane": {
+      "segment_id": 174,
+      "road_id": 39,
+      "lane_id": -7,
+      "start_lon": 126.978254,
+      "start_lat": 37.56424,
+      "end_lon": 126.978826,
+      "end_lat": 37.56424,
+      "change_left": true,
+      "change_right": false
+    },
+    "statistics": {
+      "segment_id": 174,
+      "total_reports": 1,
+      "active_reports": 1,
+      "recent_24h": 0,
+      "types": {
+        "ACCIDENT": 0,
+        "CONGESTION": 0,
+        "CONSTRUCTION": 0,
+        "LANE_BLOCKED": 0,
+        "LANE_CHANGE_DIFFICULTY": 0,
+        "OBSTACLE": 0,
+        "OTHER": 1,
+        "ROAD_CLOSED": 0
+      },
+      "recent_reports": [
+        {
+          "report_type": "OTHER",
+          "description": "차선 변경이 어렵습니다,",
+          "created_at": 1791545104.7971678,
+          "source": "MOBILE_USER"
+        }
+      ]
+    }
+  },
+  "guideline": {
+    "guideline_id": "AI_GUIDE_174_1791733854949",
+    "segment_id": 174,
+    "road_id": 39,
+    "lane_id": -7,
+    "risk_level": "LOW",
+    "reason": "단 1건의 제보로 차선 변경 어려움이 접수되었으나, 통계적 근거가 부족하여 보수적인 차선 변경 지침을 생성합니다.",
+    "confidence": 0.3,
+    "directives": [
+      {
+        "action": "CHANGE_LANE_LEFT",
+        "value": null,
+        "trigger_distance_m": 50
+      }
+    ]
+  }
+}

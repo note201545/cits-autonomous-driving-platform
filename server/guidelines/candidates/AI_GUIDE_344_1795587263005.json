@@ -1,0 +1,65 @@
+{
+  "candidate_id": "AI_GUIDE_344_1795587263005",
+  "status": "CANDIDATE",
+  "generated_by": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "generated_at": 1795587263.0054202,
+  "source": {
+    "lane": {
+      "segment_id": 344,
+      "road_id": 19,
+      "lane_id": -4,
+      "start_lon": 126.977096,
+      "start_lat": 37.564315,
+      "end_lon": 126.977763,
+      "end_lat": 37.564317,
+      "change_left": true,
+      "change_right": true
+    },
+    "statistics": {
+      "segment_id": 344,
+      "total_reports": 1,
+      "active_reports": 1,
+      "recent_24h": 1,
+      "types": {
+        "ACCIDENT": 1,
+        "CONGESTION": 0,
+        "CONSTRUCTION": 0,
+        "LANE_BLOCKED": 0,
+        "LANE_CHANGE_DIFFICULTY": 0,
+        "OBSTACLE": 0,
+        "OTHER": 0,
+        "ROAD_CLOSED": 0
+      },
+      "recent_reports": [
+        {
+          "report_type": "ACCIDENT",
+          "description": "사고12",
+          "created_at": 1795587245.1810124,
+          "source": "MOBILE_USER"
+        }
+      ]
+    }
+  },
+  "guideline": {
+    "guideline_id": "AI_GUIDE_344_1795587263005",
+    "segment_id": 344,
+    "road_id": 19,
+    "lane_id": -4,
+    "risk_level": "MEDIUM",
+    "reason": "단일 사용자로부터 해당 구간 내 사고 제보가 1건 접수되어 안전을 위해 속도를 제한하고 주의를 요함.",
+    "confidence": 0.6,
+    "directives": [
+      {
+        "action": "TARGET_SPEED",
+        "value": 30,
+        "trigger_distance_m": 50
+      },
+      {
+        "action": "LIMIT_STEERING",
+        "value": 0.3,
+        "trigger_distance_m": 50
+      }
+    ]
+  }
+}

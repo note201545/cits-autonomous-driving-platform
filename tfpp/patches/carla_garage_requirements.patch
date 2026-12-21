@@ -1,0 +1,22 @@
+diff --git a/team_code/requirements.txt b/team_code/requirements.txt
+index a36652a..c569da8 100644
+--- a/team_code/requirements.txt
++++ b/team_code/requirements.txt
+@@ -12,7 +12,7 @@ laspy==2.5.4
+ laszip==0.2.3
+ lxml==5.1.0
+ matplotlib==3.5.3
+-networkx==3.4.2
++networkx==3.2.1
+ numpy==1.26.4
+ omegaconf==2.3.0
+ opencv-python==4.6.0.66
+@@ -27,7 +27,7 @@ rdp==0.8
+ requests==2.31.0
+ scikit-image==0.19.3
+ scikit-learn==1.5.2
+-scipy==1.14.1
++scipy==1.13.1
+ setuptools==59.8.0
+ shapely==2.0.4
+ simple_watchdog_timer==0.1.1
