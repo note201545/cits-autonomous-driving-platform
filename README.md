@@ -8,6 +8,18 @@
   <br><sub>웹 관제 대시보드 ↔ CARLA 차량 실시간 연동 · <a href="docs/videos/cits_web_merged.mp4">전체 영상</a></sub>
 </p>
 
+## 시연 영상
+
+| 영상 | 내용 |
+|---|---|
+| [cits_final_1.mp4](docs/videos/cits_final_1.mp4) | 전체 시연 — CARLA Town06 실행, 차량 주행, 웹 관제소에서 차선 통제 |
+| [cits_final_2.mp4](docs/videos/cits_final_2.mp4) | 모바일 제보 → Segment 통계 → AI 지침 생성 → 승인·거절 |
+| [cits_web_merged.mp4](docs/videos/cits_web_merged.mp4) | 웹 대시보드와 CARLA 차량 실시간 연동, 원격 긴급 정지 |
+| [cits_accident_report.mp4](docs/videos/cits_accident_report.mp4) | 사고 생성과 차선 상태 표시 |
+| [cits_improved_model.mp4](docs/videos/cits_improved_model.mp4) | CARLA Town06 유턴 구간 TransFuser++ 주행 평가 |
+
+> 링크를 누르면 파일 페이지가 열립니다. 재생이 안 되면 **View raw** 또는 다운로드로 보세요.
+
 ## 왜 만들었나
 
 End-to-End 자율주행 에이전트 **TransFuser++** 는 같은 구간에서 같은 방식으로 반복 실패했습니다. 기준 평가 56회 중 완주는 2회뿐이었습니다.
